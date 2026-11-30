@@ -1,0 +1,236 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #33251f;
+    background: #fffdf9;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: 700;
+    color: #39251d !important;
+}
+
+.navbar-brand span,
+footer span {
+    color: #c77b45;
+}
+
+.nav-link {
+    margin: 0 10px;
+    color: #39251d;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #c77b45;
+}
+
+.cart-btn {
+    background: #f3e5d9;
+    color: #78462d;
+    border-radius: 25px;
+    padding: 10px 20px;
+}
+
+.hero {
+    padding: 80px 0;
+    background: #f9eee4;
+}
+
+.subtitle {
+    color: #c77b45;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #c77b45;
+}
+
+.hero-text {
+    color: #74645b;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 180px 180px 20px 20px;
+}
+
+.main-btn {
+    background: #9c5d38;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    border: none;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #633a27;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.features {
+    background: #fff;
+    color: #684632;
+    font-weight: 600;
+}
+
+.products-section h2,
+.about-section h2,
+.testimonial h2,
+.contact-section h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h5 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.product-info p {
+    color: #82756d;
+    font-size: 14px;
+}
+
+.product-info strong {
+    color: #9c5d38;
+    font-size: 19px;
+}
+
+.add-btn {
+    background: #f4e7db;
+    color: #8c5331;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.add-btn:hover {
+    background: #9c5d38;
+    color: white;
+}
+
+.about-section {
+    background: #f9eee4;
+}
+
+.about-img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-section p:not(.subtitle) {
+    line-height: 1.9;
+    color: #74645b;
+}
+
+.review-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+.review-card h3 {
+    color: #d49b42;
+}
+
+.review-card p {
+    color: #74645b;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.contact-section {
+    background: #f9eee4;
+}
+
+footer {
+    padding: 45px 0;
+    background: #30231e;
+    color: white;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #d0bfb3;
+    font-size: 14px;
+}
+
+@media(max-width: 768px) {
+    .hero {
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .hero-img {
+        height: 300px;
+        margin-top: 35px;
+    }
+
+    .products-section h2,
+    .about-section h2,
+    .testimonial h2,
+    .contact-section h2 {
+        font-size: 30px;
+    }
+}
